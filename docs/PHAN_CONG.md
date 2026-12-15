@@ -4,18 +4,22 @@ TimoRoute – Hệ thống quản lý giao nhận và cảnh báo nguy cơ giao 
 
 | Thành viên | Module | Tỷ trọng | Nhánh | Notebook |
 |---|---|---:|---|---|
-| TV1 – Nhóm trưởng | Nhóm trưởng: Kiến trúc, cơ sở dữ liệu và tích hợp | 18% | `feature/core-integration` | [Mở notebook](../notebooks/TV01_Core_Integration.ipynb) |
-| TV2 | Giao diện, trang khách hàng và PWA | 17% | `feature/customer-mobile` | [Mở notebook](../notebooks/TV02_Customer_Mobile.ipynb) |
-| TV3 | Tài khoản, phân quyền và bảo mật | 16% | `feature/auth-users` | [Mở notebook](../notebooks/TV03_Auth_Security.ipynb) |
-| TV4 | Quản lý đơn hàng và phân công giao nhận | 17% | `feature/orders-dispatch` | [Mở notebook](../notebooks/TV04_Orders_Dispatch.ipynb) |
-| TV5 | Theo dõi vận đơn, bản đồ và ảnh minh chứng | 16% | `feature/tracking-media` | [Mở notebook](../notebooks/TV05_Tracking_Media.ipynb) |
-| TV6 | Dashboard, cảnh báo và thông báo | 16% | `feature/dashboard-risk` | [Mở notebook](../notebooks/TV06_Dashboard_Risk.ipynb) |
+| TV1 – Nhóm trưởng | Nhóm trưởng: Kiến trúc, cơ sở dữ liệu và tích hợp | 18% | `lan-brand` | [Mở notebook](../notebooks/TV01_Core_Integration.ipynb) |
+| TV2 – Huyền My | Giao diện, trang khách hàng và PWA | 17% | `my-brand` | [Mở notebook](../notebooks/TV02_Customer_Mobile.ipynb) |
+| TV3 – Thu Ngân | Tài khoản, phân quyền và bảo mật | 16% | `ngân-brand` | [Mở notebook](../notebooks/TV03_Auth_Security.ipynb) |
+| TV4 – Trúc Chi | Quản lý đơn hàng và phân công giao nhận | 17% | `tchi-brand` | [Mở notebook](../notebooks/TV04_Orders_Dispatch.ipynb) |
+| TV5 – Vĩnh Chi | Theo dõi vận đơn, bản đồ và ảnh minh chứng | 16% | `vchi-brand` | [Mở notebook](../notebooks/TV05_Tracking_Media.ipynb) |
+| TV6 – Ánh Nguyệt | Dashboard, cảnh báo và thông báo | 16% | `nguyệt-brand` | [Mở notebook](../notebooks/TV06_Dashboard_Risk.ipynb) |
 
-Tổng: **100%**. Tỷ trọng dự kiến, không phải điểm thực tế. Họ tên bổ sung sau.
+Tổng: **100%**. Tỷ trọng dự kiến, không phải điểm thực tế. Tên TV1 chưa cung cấp. Nhánh ghép theo tên hiện có trên GitHub; TV1 xác nhận với nhóm.
 
-## TV1 – Nhóm trưởng: Kiến trúc, cơ sở dữ liệu và tích hợp
+## TV1 - Nhóm trưởng – Kiến trúc, cơ sở dữ liệu và tích hợp
 
-Nhánh: `feature/core-integration`
+Nhánh: `lan-brand`
+
+**Độ khó ước tính:** 4/5.
+
+**Phạm vi V4:** Giữ nguyên Experience Studio hiện có; kiểm tra iframe cùng origin, chế độ điện thoại/tablet/laptop, toàn màn hình. Chuẩn bị link HTTPS và QR khi website đã nghiệm thu; dự phòng XAMPP. Chốt schema 5 bảng và tích hợp tuần tự, không viết lại framework MVC phức tạp. Bàn giao thêm bảng quyền và checklist chạy MySQL thật; không phát tài khoản quản trị cho lớp.
 
 - Chốt phạm vi đề tài với giảng viên; xây dựng Use Case tổng quát, ERD, từ điển dữ liệu và quy ước trạng thái đơn hàng.
 - Chuẩn hóa cấu trúc MVC, kết nối PDO/MySQL, cấu hình môi trường, dữ liệu mẫu và các hàm dùng chung; hỗ trợ tách mã nguồn v1.1.
@@ -26,9 +30,13 @@ Nhánh: `feature/core-integration`
 
 **Thuyết trình:** Giới thiệu bài toán, kiến trúc, database, tích hợp và kết luận.
 
-## TV2 – Giao diện, trang khách hàng và PWA
+## TV2 - Huyền My – Giao diện, trang khách hàng và PWA
 
-Nhánh: `feature/customer-mobile`
+Nhánh: `my-brand`
+
+**Độ khó ước tính:** 3/5.
+
+**Phạm vi V4:** Giữ nguyên Home “Mọi hành trình. Một lời hẹn.”, logo.svg, hero.svg và các biến CSS gốc. TimoRoute Pocket: responsive, manifest, icon, cài đặt trên trình duyệt hỗ trợ; Service Worker chỉ cache static công khai, trang mất mạng thông báo đơn giản. Không làm offline CRUD hoặc app native. Phối hợp TV1 đặt file PWA trong public/ và kiểm tra HTTPS; hướng dẫn truy cập bằng link không bắt buộc cài app.
 
 - Giữ nhận diện Forest Green, Deep Teal, Lime Accent; xây dựng trang Home, menu, layout dùng chung và giao diện đăng nhập/đăng ký.
 - Xây dựng trang khách hàng: danh sách đơn cá nhân, giao diện tạo yêu cầu giao nhận (nếu có), tra cứu mã vận đơn và hồ sơ.
@@ -39,9 +47,13 @@ Nhánh: `feature/customer-mobile`
 
 **Thuyết trình:** Demo trang Home, khách hàng và mở ứng dụng từ icon điện thoại.
 
-## TV3 – Tài khoản, phân quyền và bảo mật
+## TV3 - Thu Ngân – Tài khoản, phân quyền và bảo mật
 
-Nhánh: `feature/auth-users`
+Nhánh: `ngân-brand`
+
+**Độ khó ước tính:** 3,5/5.
+
+**Phạm vi V4:** Dùng form/nhãn/nút có sẵn. Hoàn thiện đăng nhập, đăng ký, đăng xuất, CRUD và kiểm tra quyền phía server; Session, hash, CSRF, validate, prepared statements và escape. Khóa tài khoản/đổi mật khẩu chỉ thực hiện theo schema đã duyệt; không cần OTP, email, OAuth. Khi chia sẻ demo, chỉ cấp quyền phù hợp; loại bỏ thông tin đăng nhập quản trị mẫu khỏi trang công khai, không dùng dữ liệu thật.
 
 - Lập trình đăng ký, đăng nhập, đăng xuất, Session, cập nhật hồ sơ và đổi mật khẩu; băm mật khẩu bằng password_hash/password_verify.
 - CRUD tài khoản nhân viên, khách hàng; tìm kiếm, phân trang và khóa tài khoản theo quy tắc nghiệp vụ.
@@ -52,9 +64,13 @@ Nhánh: `feature/auth-users`
 
 **Thuyết trình:** Demo đăng nhập, quyền truy cập và quản trị tài khoản.
 
-## TV4 – Quản lý đơn hàng và phân công giao nhận
+## TV4 - Trúc Chi – Quản lý đơn hàng và phân công giao nhận
 
-Nhánh: `feature/orders-dispatch`
+Nhánh: `tchi-brand`
+
+**Độ khó ước tính:** 3,5/5.
+
+**Phạm vi V4:** Giữ bảng danh sách, filter, form và nút theo CSS gốc. Làm CRUD, tìm kiếm, phân trang, phân công nhân viên; dùng hạn giao để lọc/sắp xếp danh sách đơn cần ưu tiên cùng TV6. Không tự thêm trường hoặc thuật toán tối ưu tuyến. Với đơn đã giao/hủy, thống nhất quyền sửa/xóa; lưu lịch sử khi cần và kiểm thử toàn luồng.
 
 - Xây dựng CRUD đơn hàng: mã vận đơn, người gửi/nhận, địa chỉ, kiện hàng, hạn giao, ghi chú; kiểm tra dữ liệu hợp lệ.
 - Quản lý danh sách, chi tiết, tìm kiếm, lọc theo trạng thái và phân trang; phối hợp TV2 cho luồng tạo đơn phía khách hàng.
@@ -65,9 +81,13 @@ Nhánh: `feature/orders-dispatch`
 
 **Thuyết trình:** Demo tạo, sửa, tìm kiếm, phân trang và phân công đơn.
 
-## TV5 – Theo dõi vận đơn, bản đồ và ảnh minh chứng
+## TV5 - Vĩnh Chi – Theo dõi vận đơn, bản đồ và ảnh minh chứng
 
-Nhánh: `feature/tracking-media`
+Nhánh: `vchi-brand`
+
+**Độ khó ước tính:** 3,5/5.
+
+**Phạm vi V4:** Delivery Journey: timeline từ events, trạng thái và delivered_at thật. Route Lab: tận dụng SVG và JavaScript sẵn có, start/pause/reset/tiến độ, ghi rõ mô phỏng; không GPS. Upload nhiều ảnh, tối đa 5 ảnh mỗi lượt, 3 MB/ảnh, kiểm tra MIME và quyền. Phân biệt xe chạy mô phỏng với dữ liệu vận đơn cập nhật qua Fetch; dùng dữ liệu/ảnh giả lập.
 
 - Xây dựng nhật ký vận chuyển, cập nhật trạng thái theo luồng hợp lệ; ghi thời gian giao thực tế khi hoàn tất.
 - Hoàn thiện tra cứu và chi tiết hành trình; Fetch API cập nhật trạng thái định kỳ, kiểm tra quyền xem và cập nhật.
@@ -78,9 +98,13 @@ Nhánh: `feature/tracking-media`
 
 **Thuyết trình:** Demo nhân viên cập nhật đơn, xe di chuyển và tải ảnh.
 
-## TV6 – Dashboard, cảnh báo và thông báo
+## TV6 - Ánh Nguyệt – Dashboard, cảnh báo và thông báo
 
-Nhánh: `feature/dashboard-risk`
+Nhánh: `nguyệt-brand`
+
+**Độ khó ước tính:** 3/5.
+
+**Phạm vi V4:** Control Tower: thẻ KPI, biểu đồ đơn giản, lọc thời gian. TimeGuard: đơn chưa giao/chưa hủy, còn 0–24h cảnh báo, dưới 0h quá hạn; sắp xếp hạn giao tăng dần, thời gian còn lại có thể hiển thị dạng giờ/phút khi mở trang, không cần cập nhật từng giây. Tỷ lệ đúng hạn tính trên đơn đã giao đủ mốc. CRUD thông báo và rich text editor lọc HTML tại server; không AI.
 
 - Xây dựng Dashboard Admin: tổng đơn, đơn đang giao, đã giao, đúng hạn, giao trễ, biểu đồ và lọc thời gian.
 - Xây dựng Risk Warning: đơn chưa giao còn tối đa 24 giờ thì cảnh báo; quá hạn thì ưu tiên; loại đơn hủy/đã giao khỏi cảnh báo đang mở.
@@ -90,3 +114,6 @@ Nhánh: `feature/dashboard-risk`
 **Bàn giao:** Dashboard, logic cảnh báo PHP/SQL, module thông báo/editor và ca kiểm thử.
 
 **Thuyết trình:** Demo thống kê, đơn sắp quá hạn/quá hạn và thông báo.
+
+## Quy chuẩn chung
+PHP + MySQL + PWA; giữ Home, logo và màu gốc theo [quy chuẩn giao diện](QUY_CHUAN_GIAO_DIEN.md). Xem [khung code](KHUNG_CODE_MODULES.md). Không làm thêm AI, GPS thật hoặc ứng dụng native. Độ khó và tỷ trọng là ước tính, không phải điểm đóng góp.

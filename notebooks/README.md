@@ -8,3 +8,5 @@ Mỗi notebook có tiêu đề thành viên, nhiệm vụ, khung code theo chứ
 - TV4 – Trúc Chi: [TV04_Orders_Dispatch.ipynb](TV04_Orders_Dispatch.ipynb)
 - TV5 – Vĩnh Chi: [TV05_Tracking_Media.ipynb](TV05_Tracking_Media.ipynb)
 - TV6 – Ánh Nguyệt: [TV06_Dashboard_Risk.ipynb](TV06_Dashboard_Risk.ipynb)
+
+Quy chuẩn V4: dùng chung [màu sắc và giao diện](../docs/QUY_CHUAN_GIAO_DIEN.md); xem [phân công và nhánh](../docs/PHAN_CONG.md). Giữ nguyên các khung code V3; mỗi người hoàn thiện và kiểm thử module riêng.

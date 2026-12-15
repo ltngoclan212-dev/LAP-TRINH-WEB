@@ -1,42 +1,33 @@
-# Đưa sườn dự án lên GitHub
+# Làm việc nhóm trên GitHub – V4
 
-Tạo repo **Private** mới tại https://github.com/new, tên `TimoRoute`. Không chọn tạo README, .gitignore hay license vì bộ sườn đã có README và .gitignore. Repo chưa được tạo tự động; các lệnh dưới đây chỉ chạy sau khi tạo thành công và xác nhận đúng tài khoản.
+Repository hiện có: https://github.com/ltngoclan212-dev/LAP-TRINH-WEB (public). Không tạo repo mới, không git init lại, không force push.
 
-Giải nén ZIP rồi mở **thư mục TimoRoute_GitHub_Starter** trong VS Code (thư mục chứa README.md). Terminal PowerShell:
+| TV | Nhánh cá nhân |
+|---|---|
+| TV1 – Nhóm trưởng | `lan-brand` |
+| TV2 – Huyền My | `my-brand` |
+| TV3 – Thu Ngân | `ngân-brand` |
+| TV4 – Trúc Chi | `tchi-brand` |
+| TV5 – Vĩnh Chi | `vchi-brand` |
+| TV6 – Ánh Nguyệt | `nguyệt-brand` |
 
+Nhánh ghép theo tên hiện có; TV1 xác nhận trước khi giao việc. Mỗi người dùng đúng repository và nhánh.
+
+## Đồng bộ trước khi bắt đầu
+TV1 đưa bản cập nhật V4 lên main, rồi đồng bộ main vào từng nhánh. Trên GitHub Desktop: Fetch origin; nếu cần Pull origin; chuyển sang nhánh cá nhân; Branch → Update from default branch (hoặc Merge into current branch, chọn main đã pull mới nhất); kiểm tra, Push origin. Không ghi đè thay đổi của thành viên. Nếu conflict, dừng và trao đổi TV1.
+
+Terminal tương đương (ví dụ TV4, chỉ chạy khi working tree sạch):
 ```powershell
-git init -b main
-git add .
-git commit -m "Initialize TimoRoute web project and six member workbooks"
-git remote add origin https://github.com/tanlen06-debug/TimoRoute.git
-git push -u origin main
+git status
+git fetch origin
+git switch tchi-brand
+git pull --ff-only origin tchi-brand
+git merge origin/main
+git push origin tchi-brand
 ```
 
-Nếu Git chưa biết tên/email, thiết lập `git config user.name` và `git config user.email` bằng thông tin GitHub của bạn, rồi chạy lại commit. Khi push, đăng nhập GitHub nếu được yêu cầu. Không nhập token vào file hoặc chat.
+## Làm việc hàng ngày
+Mở đúng nhánh; chỉ sửa module/asset/notebook/minh chứng của mình. Commit nhỏ có nội dung rõ ràng; push nhánh cá nhân; mở Pull Request vào main để TV1 review, chạy lint và kiểm thử MySQL. File chung/schema cần TV1 duyệt trước.
 
-## Tạo 6 nhánh từ main sau khi push thành công
-```powershell
-$branches = @("feature/core-integration", "feature/customer-mobile", "feature/auth-users", "feature/orders-dispatch", "feature/tracking-media", "feature/dashboard-risk")
-foreach ($branch in $branches) {
-    git push origin "main:refs/heads/$branch"
-    if ($LASTEXITCODE -ne 0) { throw "Push branch failed: $branch" }
-}
-```
-
-## Mời và bảo vệ nhánh
-Trong repo: Settings → Collaborators → Add people, thêm tài khoản từng thành viên; repo private chỉ người có quyền mới truy cập. Settings → Rules/Rulesets hoặc Branches: yêu cầu PR, review, không force push/delete main; khả năng áp dụng bảo vệ nhánh phụ thuộc gói GitHub và quyền repo. Không tuyên bố đã khóa main khi chưa kiểm tra thực tế.
-
-## Thành viên làm việc
-Ví dụ TV4:
-```powershell
-git clone https://github.com/tanlen06-debug/TimoRoute.git
-cd TimoRoute
-git switch feature/orders-dispatch
-git pull --ff-only origin feature/orders-dispatch
-# Sửa code và notebook cá nhân
- git status
- git add .
- git commit -m "TV4: implement order feature"
- git push origin feature/orders-dispatch
-```
-Mở pull request về main trên GitHub, TV1 review trước khi merge. Cập nhật main vào nhánh bằng `git fetch origin` rồi `git merge origin/main` trên nhánh của mình; xử lý xung đột, chạy test rồi push. Không push thẳng vào main. Không commit mật khẩu sản xuất, dữ liệu cá nhân hoặc ảnh giao nhận thật.
+## Bảo vệ main
+Chủ repo mở Settings → Rules / Rulesets (hoặc Branches), áp dụng cho main, yêu cầu pull request, review phù hợp, chặn force push và xóa nhánh. Kiểm tra hiệu lực, quyền merge và khả năng áp dụng theo gói GitHub. Không chia sẻ token, mật khẩu sản xuất, dữ liệu thật hoặc ảnh cá nhân.
