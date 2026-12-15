@@ -1,0 +1,11 @@
+/* Huyền My: scope selectors to own component; do not override global tokens. */
+.tr-customer { display: grid; gap: 1rem; min-width: 0; }
+.tr-customer article { padding: 1rem; border: 1px solid #d9e4d9; border-radius: 12px; overflow-wrap: anywhere; }
+.tr-customer a { color: #176c61; font-weight: 600; }
+@media (max-width: 600px) { .tr-customer article { padding: .75rem; } }
+/* TODO: complete Home, navigation, form and responsive layout with TV1-approved shared styles. */
+
+.tr-home, .tr-customer-form, .tr-profile { min-width: 0; }
+.tr-home { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+@media (max-width: 768px) { .tr-home { grid-template-columns: minmax(0,1fr); } }
+/* TODO: finish menu collapse, tablet layouts, form validation styles, keyboard focus and table overflow. */
