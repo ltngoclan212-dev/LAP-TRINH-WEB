@@ -1,0 +1,14 @@
+storage/*
+!storage/.htaccess
+.env
+
+.env
+.env.*
+!.env.example
+*.log
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+storage/*
+!storage/.htaccess
+!storage/.gitkeep
