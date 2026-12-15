@@ -32,3 +32,18 @@ Các file mới là khung phát triển, chưa được gắn vào router hiện
 - TV1 quản lý `app/actions.php`, `app/helpers.php`, `app/Store.php`, `app/config.php`, `public/index.php`, `public/assets/app.js`, `public/assets/style.css`, `database/timoroute.sql`. TV2 đề xuất layout và CSS chung. TV1 ghép từng handler đã review, không chạy đồng thời handler cũ/mới.
 - Mỗi người sửa module và tài nguyên mang mã TV của mình, notebook và minh chứng riêng. Nếu cần đổi schema hoặc route/action, báo TV1.
 - Chạy lint và kiểm thử MySQL/HTTP, không coi lint là hoàn thành. PWA cần manifest/worker đúng scope, HTTPS hoặc localhost và chỉ cache static công khai. Không đưa mật khẩu hoặc dữ liệu cá nhân lên repo.
+
+## Phạm vi chốt V4
+Giữ nguyên code sườn V3. Dùng chung [quy chuẩn giao diện](QUY_CHUAN_GIAO_DIEN.md), không đổi logo/CSS gốc. Các điểm nhấn là cách trình bày và hoàn thiện nghiệp vụ đã có, không yêu cầu công nghệ mới.
+
+- TV1 – Nhóm trưởng (`lan-brand`): Giữ nguyên Experience Studio hiện có; kiểm tra iframe cùng origin, chế độ điện thoại/tablet/laptop, toàn màn hình. Chuẩn bị link HTTPS và QR khi website đã nghiệm thu; dự phòng XAMPP. Chốt schema 5 bảng và tích hợp tuần tự, không viết lại framework MVC phức tạp. Bàn giao thêm bảng quyền và checklist chạy MySQL thật; không phát tài khoản quản trị cho lớp.
+
+- TV2 – Huyền My (`my-brand`): Giữ nguyên Home “Mọi hành trình. Một lời hẹn.”, logo.svg, hero.svg và các biến CSS gốc. TimoRoute Pocket: responsive, manifest, icon, cài đặt trên trình duyệt hỗ trợ; Service Worker chỉ cache static công khai, trang mất mạng thông báo đơn giản. Không làm offline CRUD hoặc app native. Phối hợp TV1 đặt file PWA trong public/ và kiểm tra HTTPS; hướng dẫn truy cập bằng link không bắt buộc cài app.
+
+- TV3 – Thu Ngân (`ngân-brand`): Dùng form/nhãn/nút có sẵn. Hoàn thiện đăng nhập, đăng ký, đăng xuất, CRUD và kiểm tra quyền phía server; Session, hash, CSRF, validate, prepared statements và escape. Khóa tài khoản/đổi mật khẩu chỉ thực hiện theo schema đã duyệt; không cần OTP, email, OAuth. Khi chia sẻ demo, chỉ cấp quyền phù hợp; loại bỏ thông tin đăng nhập quản trị mẫu khỏi trang công khai, không dùng dữ liệu thật.
+
+- TV4 – Trúc Chi (`tchi-brand`): Giữ bảng danh sách, filter, form và nút theo CSS gốc. Làm CRUD, tìm kiếm, phân trang, phân công nhân viên; dùng hạn giao để lọc/sắp xếp danh sách đơn cần ưu tiên cùng TV6. Không tự thêm trường hoặc thuật toán tối ưu tuyến. Với đơn đã giao/hủy, thống nhất quyền sửa/xóa; lưu lịch sử khi cần và kiểm thử toàn luồng.
+
+- TV5 – Vĩnh Chi (`vchi-brand`): Delivery Journey: timeline từ events, trạng thái và delivered_at thật. Route Lab: tận dụng SVG và JavaScript sẵn có, start/pause/reset/tiến độ, ghi rõ mô phỏng; không GPS. Upload nhiều ảnh, tối đa 5 ảnh mỗi lượt, 3 MB/ảnh, kiểm tra MIME và quyền. Phân biệt xe chạy mô phỏng với dữ liệu vận đơn cập nhật qua Fetch; dùng dữ liệu/ảnh giả lập.
+
+- TV6 – Ánh Nguyệt (`nguyệt-brand`): Control Tower: thẻ KPI, biểu đồ đơn giản, lọc thời gian. TimeGuard: đơn chưa giao/chưa hủy, còn 0–24h cảnh báo, dưới 0h quá hạn; sắp xếp hạn giao tăng dần, thời gian còn lại có thể hiển thị dạng giờ/phút khi mở trang, không cần cập nhật từng giây. Tỷ lệ đúng hạn tính trên đơn đã giao đủ mốc. CRUD thông báo và rich text editor lọc HTML tại server; không AI.

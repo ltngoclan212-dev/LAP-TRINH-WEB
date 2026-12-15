@@ -1,4 +1,4 @@
-# TimoRoute — GitHub Starter
+# TimoRoute — Final Project Starter V4
 
 **Hệ thống quản lý giao nhận và cảnh báo nguy cơ giao hàng trễ**  
 Học phần Lập trình Web 121031 | 6 thành viên  
@@ -10,9 +10,13 @@ Học phần Lập trình Web 121031 | 6 thành viên
 - [Sườn báo cáo và yêu cầu giảng viên](docs/SUON_BAO_CAO.md)
 - [Kiến trúc, schema và kế hoạch tích hợp](docs/KIEN_TRUC.md)
 - [Tiến độ, kiểm thử, nghiệm thu](docs/KE_HOACH.md)
-- [Hướng dẫn đưa lên GitHub](docs/GITHUB.md)
+- [Hướng dẫn làm việc GitHub](docs/GITHUB.md)
 - [Notebook từng thành viên](notebooks/README.md)
+- [Quy chuẩn giao diện](docs/QUY_CHUAN_GIAO_DIEN.md)
+- [Khung code riêng](docs/KHUNG_CODE_MODULES.md)
 - [Home PWA thử nghiệm](prototypes/home-pwa/README.txt)
+
+**Phạm vi chốt:** PHP + MySQL + PWA; Control Tower, TimeGuard, Delivery Journey, Route Lab, TimoRoute Pocket và Experience Studio. Giữ nguyên thiết kế Home gốc. Link HTTPS + QR là mục tiêu trình diễn, chỉ công bố sau kiểm thử. Không AI/GPS thật/app native.
 
 **Trạng thái:** mã PHP/SQL nền tảng v1.1 Experience đã được giữ lại. PWA Home nằm riêng trong `prototypes/home-pwa`, chưa tích hợp website thật. Notebook là mẫu công việc, không phải kết quả đã hoàn thành. Chưa nghiệm thu MySQL thật, PWA, hosting hoặc bảo mật sản xuất. Không dùng tài khoản demo khi deploy công khai.
 
