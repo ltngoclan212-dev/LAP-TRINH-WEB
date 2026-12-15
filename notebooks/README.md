@@ -1,10 +1,10 @@
-# Notebook cá nhân
+# Notebook cá nhân TimoRoute
 
-Mở trực tiếp trên GitHub hoặc VS Code (Jupyter extension nếu cần chỉnh sửa). Đây là nhật ký Markdown trong định dạng `.ipynb`, không phải notebook Python thực thi PHP. Mỗi người chỉ cập nhật notebook của mình và mã nguồn được phân công.
+Mỗi notebook có tiêu đề thành viên, nhiệm vụ, khung code theo chức năng, kiểm thử và nhật ký. Các đoạn code PHP/JS/CSS/JSON hiển thị bằng Markdown, không chạy bằng kernel Python. File code tương ứng nằm trong thư mục module riêng.
 
-- [TV01 – Nhóm trưởng: Kiến trúc, cơ sở dữ liệu và tích hợp](TV01_Core_Integration.ipynb) — `feature/core-integration`
-- [TV02 – Giao diện, trang khách hàng và PWA](TV02_Customer_Mobile.ipynb) — `feature/customer-mobile`
-- [TV03 – Tài khoản, phân quyền và bảo mật](TV03_Auth_Security.ipynb) — `feature/auth-users`
-- [TV04 – Quản lý đơn hàng và phân công giao nhận](TV04_Orders_Dispatch.ipynb) — `feature/orders-dispatch`
-- [TV05 – Theo dõi vận đơn, bản đồ và ảnh minh chứng](TV05_Tracking_Media.ipynb) — `feature/tracking-media`
-- [TV06 – Dashboard, cảnh báo và thông báo](TV06_Dashboard_Risk.ipynb) — `feature/dashboard-risk`
+- TV1 – Nhóm trưởng: [TV01_Core_Integration.ipynb](TV01_Core_Integration.ipynb)
+- TV2 – Huyền My: [TV02_Customer_Mobile.ipynb](TV02_Customer_Mobile.ipynb)
+- TV3 – Thu Ngân: [TV03_Auth_Security.ipynb](TV03_Auth_Security.ipynb)
+- TV4 – Trúc Chi: [TV04_Orders_Dispatch.ipynb](TV04_Orders_Dispatch.ipynb)
+- TV5 – Vĩnh Chi: [TV05_Tracking_Media.ipynb](TV05_Tracking_Media.ipynb)
+- TV6 – Ánh Nguyệt: [TV06_Dashboard_Risk.ipynb](TV06_Dashboard_Risk.ipynb)
